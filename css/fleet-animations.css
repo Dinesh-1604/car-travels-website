@@ -1,0 +1,47 @@
+/* Fleet Car Animations */
+.fleet-car-svg {
+    transition: all 0.3s ease;
+}
+
+.fleet-card:hover .fleet-car-svg {
+    transform: scale(1.05);
+}
+
+.fleet-wheel {
+    animation: wheelRotate 2s linear infinite;
+    transform-origin: center;
+}
+
+@keyframes wheelRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.car-illustration {
+    transition: all 0.3s ease;
+}
+
+.fleet-card:hover .car-illustration {
+    transform: translateY(-5px);
+}
+
+/* Car hover effects */
+.sedan-car:hover {
+    filter: brightness(1.1);
+}
+
+.suv-car:hover {
+    filter: brightness(1.1);
+}
+
+.luxury-car:hover {
+    filter: brightness(1.1);
+}
+
+.tempo-car:hover {
+    filter: brightness(1.1);
+}
